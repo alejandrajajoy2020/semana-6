@@ -1,0 +1,12 @@
+Al enviar una petición POST a http://localhost:3000/registro con el JSON:
+{
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+el servidor devuelve el siguiente JSON:
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+Esto sucede porque la ruta /registro lee los valores de req.body y los devuelve en la respuesta.

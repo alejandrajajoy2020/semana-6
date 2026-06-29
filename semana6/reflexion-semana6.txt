@@ -1,0 +1,9 @@
+Es importante que las plataformas tecnológicas reciban reportes de los ciudadanos de forma estructurada.
+Un formato como JSON permite que los datos sean procesados fácilmente por el servidor.
+Esto ayuda a organizar la información y a evitar errores de interpretación.
+Los reportes estructurados permiten clasificar incidencias por tipo y prioridad.
+También facilitan el almacenamiento y la búsqueda de información en bases de datos.
+Cuando una plataforma recibe datos bien formateados, puede automatizar respuestas o alertas.
+La estructura ayuda a que varios sistemas diferentes compartan información de forma segura.
+Además, facilita el análisis y la generación de estadísticas para mejorar servicios.
+Por eso es clave para sistemas de participación ciudadana y reportes comunitarios.
